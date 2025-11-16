@@ -1,0 +1,20 @@
+# Node modules
+node_modules/
+frontend/node_modules/
+
+# Lock files
+package-lock.json
+frontend/package-lock.json
+yarn.lock
+frontend/yarn.lock
+
+# Build outputs
+dist/
+build/
+frontend/dist/
+frontend/build/
+
+# System files
+.DS_Store
+.vscode/
+*.log
